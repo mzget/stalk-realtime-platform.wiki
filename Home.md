@@ -2,6 +2,10 @@ Welcome to the stalk-realtime-platform wiki!
 
 ### Stalk
 - A fast, scalable, distributed long polling realtime architecture.
+- Communications API that allows software developers to embed voice, text, video into apps.
+
+### Goal
+- A Communications API Company.
 
 * [Realworld of Realtime API](https://github.com/mzget/stalk-realtime-platform/wiki/Realworld-of-Realtime-API)
 * [Server-Availability](https://github.com/mzget/stalk-ionic-sample/wiki/Server-Availability)
