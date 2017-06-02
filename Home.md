@@ -8,7 +8,7 @@ Welcome to the stalk-realtime-platform wiki!
 - A Communications API that allows software developers to embed voice, text, video into apps.
 
 ### Goal
-- A Communications API Company.
+- A Communications API Company that build on top of up to date world standard communication like voice/video call, sms/mms, text messaging, email, push notification.
 
 ### Overview
 * [Realworld of Realtime API](https://github.com/mzget/stalk-realtime-platform/wiki/Realworld-of-Realtime-API)
