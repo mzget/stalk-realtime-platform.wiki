@@ -3,7 +3,7 @@ Welcome to the stalk-realtime-platform wiki!
 ### Who are we.
 - We are a programmers , engineers who code in various realtime applications.
 
-### Stalk
+### What is Stalk
 - A fast, scalable, distributed long polling realtime architecture.
 - A Communications API that allows software developers to embed voice, text, video into apps.
 
