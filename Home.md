@@ -2,3 +2,24 @@ Welcome to the stalk-realtime-platform wiki!
 
 ### Stalk
 - A fast, scalable, distributed long polling realtime architecture.
+
+### Stalk client SDK.
+
+**Android Java.**
+[https://github.com/mzget/stalk-droid-client](https://github.com/mzget/stalk-droid-client)
+
+**Universal JavaScript.** [https://github.com/mzget/stalk-javascript-client](https://github.com/mzget/stalk-javascript-client)
+- [x] react-native 
+- [x] react
+- [x] node.js https://github.com/mzget/stalk-express-client
+
+
+**Unity3D C#**
+[https://github.com/mzget/stalk-c-sharp-unity3d-client](https://github.com/mzget/stalk-c-sharp-unity3d-client)
+
+### Client Roadmap.
+- [ ] php
+- [ ] dotnet core
+- [ ] Xamarin C#
+- [ ] iOS obj-c
+- [ ] iOS swift
