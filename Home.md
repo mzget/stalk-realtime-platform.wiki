@@ -1,4 +1,4 @@
-[Realworld of Realtime API](https://github.com/mzget/stalk-realtime-platform/wiki/Realworld-of-Realtime-API)Welcome to the stalk-realtime-platform wiki!
+Welcome to the stalk-realtime-platform wiki!
 
 ### Stalk
 - A fast, scalable, distributed long polling realtime architecture.
