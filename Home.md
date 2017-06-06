@@ -17,7 +17,7 @@ Welcome to the stalk-realtime-platform wiki!
 
 ### Overview
 * [Realworld of Realtime API](https://github.com/mzget/stalk-realtime-platform/wiki/Realworld-of-Realtime-API)
-* [Server-Availability](https://github.com/mzget/stalk-ionic-sample/wiki/Server-Availability)
+* [Server-Availability](https://github.com/mzget/stalk-realtime-platform/wiki/Server-Availability)
 
 ### Stalk client SDK.
 
