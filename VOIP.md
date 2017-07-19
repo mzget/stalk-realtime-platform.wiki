@@ -1,6 +1,6 @@
 ## WebRTC signaling call diagram.
 
-![signaling call diagram](https://github.com/mzget/stalk-ionic-sample/wiki/WebRTC_calling_sequence.png)
+![signaling call diagram](https://github.com/mzget/stalk-realtime-platform/wiki/assets/WebRTCSignalingCallDiagram.jpg)
 
 ## STALK-VOIP Architecture.
 
