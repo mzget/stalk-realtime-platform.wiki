@@ -1,21 +1,7 @@
 Welcome to the stalk-realtime-platform wiki!
 
-### Who are we.
-- We are a programmers , engineers who code in various realtime applications.
-
-### What is Stalk
-- A fast, scalable, distributed long polling realtime architecture.
-- A Communications API that allows software developers to embed voice, text, video into apps.
-
-### Goal
-- A Communications API Company that build on top of up to date world standard communication like 
-    - voice/video call, 
-    - sms/mms,
-    - messaging,
-    - email,
-    - push notification.
-
 ### Overview
+* [About](https://github.com/mzget/stalk-realtime-platform/wiki/About)
 * [Realworld of Realtime API](https://github.com/mzget/stalk-realtime-platform/wiki/Realworld-of-Realtime-API)
 * [Server-Availability](https://github.com/mzget/stalk-realtime-platform/wiki/Server-Availability)
 * [VOIP](https://github.com/mzget/stalk-realtime-platform/wiki/VOIP)
