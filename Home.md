@@ -4,6 +4,7 @@ Welcome to the stalk-realtime-platform wiki!
 * [About](https://github.com/mzget/stalk-realtime-platform/wiki/About)
 * [Realworld of Realtime API](https://github.com/mzget/stalk-realtime-platform/wiki/Realworld-of-Realtime-API)
 * [Server-Availability](https://github.com/mzget/stalk-realtime-platform/wiki/Server-Availability)
+* Platform Architecture
 * [VOIP service](https://github.com/mzget/stalk-realtime-platform/wiki/VOIP)
 * Messaging service
 
