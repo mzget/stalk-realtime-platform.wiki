@@ -17,7 +17,7 @@ Welcome to the stalk-realtime-platform wiki!
 - [x] react-native 
 - [x] react
 - [x] node.js https://github.com/mzget/stalk-express-client
-
+- [x] Universal javascript WebRTC implementation. https://github.com/mzget/s-talk-js-webrtc
 
 **Unity3D C#**
 [https://github.com/mzget/stalk-c-sharp-unity3d-client](https://github.com/mzget/stalk-c-sharp-unity3d-client)
